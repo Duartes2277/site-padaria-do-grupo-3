@@ -1,0 +1,277 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Padaria do Grupo 3</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff8ed;
+    color: #3e2415;
+}
+
+/* MENU */
+
+nav {
+    background: #4b2816;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd27a;
+}
+
+/* CAPA */
+
+.hero {
+    min-height: 500px;
+    background: linear-gradient(rgba(60,30,10,0.55), rgba(60,30,10,0.55)),
+                url("https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: white;
+    font-size: 21px;
+}
+
+.botao {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 28px;
+    background: #d9913c;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.botao:hover {
+    background: #b96f24;
+}
+
+/* SOBRE */
+
+.sobre {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.sobre h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+    color: #6b3518;
+}
+
+.sobre p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* PRODUTOS */
+
+.produtos {
+    padding: 60px 20px;
+    text-align: center;
+    background: #f4e1c1;
+}
+
+.produtos h2 {
+    font-size: 35px;
+    margin-bottom: 35px;
+    color: #6b3518;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    width: 270px;
+    padding: 30px 20px;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+}
+
+.card .icone {
+    font-size: 50px;
+}
+
+.card h3 {
+    margin: 15px 0;
+    color: #7a401d;
+}
+
+.card p {
+    line-height: 1.5;
+}
+
+/* CONTATO */
+
+.contato {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.contato h2 {
+    color: #6b3518;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.contato p {
+    font-size: 18px;
+    margin: 10px;
+}
+
+/* RODAPÉ */
+
+footer {
+    background: #4b2816;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#inicio">Início</a>
+    <a href="#sobre">Sobre nós</a>
+    <a href="#produtos">Produtos</a>
+    <a href="#contato">Contato</a>
+</nav>
+
+<section class="hero" id="inicio">
+    <div>
+        <h1>Padaria do Grupo 3</h1>
+
+        <p>
+            Sabor, qualidade e carinho em cada momento.
+        </p>
+
+        <a href="#produtos" class="botao">
+            Conheça nossos produtos
+        </a>
+    </div>
+</section>
+
+<section class="sobre" id="sobre">
+
+    <h2>Bem-vindo à Padaria do Grupo 3</h2>
+
+    <p>
+        Aqui você encontra pães fresquinhos, bolos deliciosos,
+        doces e outras opções preparadas com carinho.
+        Nosso objetivo é levar sabor e qualidade para o seu dia.
+    </p>
+
+</section>
+
+<section class="produtos" id="produtos">
+
+    <h2>Nossos produtos</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="icone">🥖</div>
+
+            <h3>Pães fresquinhos</h3>
+
+            <p>
+                Pães preparados para deixar seu café da manhã
+                ainda mais especial.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icone">🍰</div>
+
+            <h3>Bolos</h3>
+
+            <p>
+                Bolos deliciosos para acompanhar aquele
+                café ou comemorar momentos especiais.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icone">🍩</div>
+
+            <h3>Doces</h3>
+
+            <p>
+                Delícias doces para deixar seu dia
+                muito mais gostoso.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contato" id="contato">
+
+    <h2>Entre em contato</h2>
+
+    <p>📍 Venha conhecer a Padaria do Grupo 3</p>
+
+    <p>📞 Telefone: (00) 00000-0000</p>
+
+    <p>📧 Email: contato@padariadogrupo3.com</p>
+
+</section>
+
+<footer>
+
+    <p>
+        © 2026 Padaria do Grupo 3 — Todos os direitos reservados.
+    </p>
+
+</footer>
+
+</body>
+</html>
+```
