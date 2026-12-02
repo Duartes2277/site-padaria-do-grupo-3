@@ -1,0 +1,110 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padaria do Grupo 3</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #fff8e7;
+            color: #4b2e1f;
+        }
+
+        header {
+            background: #8b4513;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 18px;
+        }
+
+        section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .produtos {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .produto {
+            background: white;
+            width: 220px;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        .produto h3 {
+            color: #8b4513;
+        }
+
+        footer {
+            background: #4b2e1f;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🥖 Padaria do Grupo 3</h1>
+        <p>Sabor e qualidade todos os dias!</p>
+    </header>
+
+    <section>
+        <h2>Bem-vindo!</h2>
+        <p>
+            Aqui você encontra pães fresquinhos, bolos, doces
+            e muitas outras delícias preparadas com carinho.
+        </p>
+    </section>
+
+    <section>
+        <h2>Nossos produtos</h2>
+
+        <div class="produtos">
+
+            <div class="produto">
+                <h3>🥖 Pães</h3>
+                <p>Pães fresquinhos e saborosos todos os dias.</p>
+            </div>
+
+            <div class="produto">
+                <h3>🍰 Bolos</h3>
+                <p>Bolos deliciosos para deixar seu dia melhor.</p>
+            </div>
+
+            <div class="produto">
+                <h3>🍩 Doces</h3>
+                <p>Doces preparados com muito carinho.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Padaria do Grupo 3</p>
+    </footer>
+
+</body>
+</html>
+```
